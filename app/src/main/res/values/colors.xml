@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="blue">#0A66C2</color>
+    <color name="gray">#A9A9A9</color>
+    <color name="yellow">#FFCC00</color>
 </resources>
+

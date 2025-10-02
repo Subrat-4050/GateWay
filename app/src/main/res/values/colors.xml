@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
     <color name="blue">#0A66C2</color>
+    <color name="light_blue">#ADD8E6</color>
     <color name="gray">#A9A9A9</color>
     <color name="yellow">#FFCC00</color>
-</resources>
 
+    <color name="background_color">#FFFFFF</color> <!-- or your light mode background -->
+    <color name="cursor_color">#555</color>
+
+</resources>

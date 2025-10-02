@@ -21,6 +21,7 @@
             android:layout_height="wrap_content">
 
             <ImageView
+                android:id="@+id/back_arrow_main"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:src="@drawable/baseline_arrow_back_24"
@@ -161,9 +162,10 @@
             android:layout_marginBottom="24dp"
             android:backgroundTint="@color/blue"
             android:text="Sign Up"
+            android:fontFamily="@font/arima_madurai_bold"
+            android:textFontWeight="1000"
             android:textColor="?android:textColorPrimary"
-            android:textSize="22sp"
-            android:paddingVertical="10dp"
+            android:textSize="24sp"
             app:cornerRadius="18dp"
             />
 
@@ -234,6 +236,7 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/go_login_screen"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
@@ -244,12 +247,16 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Already have an account?"
+                android:fontFamily="@font/arima_madurai_thin"
+                android:textFontWeight="1000"
                 android:layout_marginHorizontal="3dp"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Login"
+                android:fontFamily="@font/arima_madurai_thin"
+                android:textFontWeight="1000"
                 android:layout_marginHorizontal="3dp"
                 android:textColor="@color/yellow"/>
 
